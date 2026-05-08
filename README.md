@@ -4,6 +4,14 @@ A light system tray Brightness Controller using mouse focus and keyboard shortcu
 
 Version 3.3.0 · X11 + Wayland
 
+<img width="290" height="365" alt="NewBrightMenu" src="https://github.com/user-attachments/assets/69a9da33-fe6f-4231-9e7f-1f125d1c7722" />
+
+</br>
+
+<b>Adjust Brightness... Pop-up</b> (Optional)
+
+<img width="290" height="221" alt="NewBrightSliders" src="https://github.com/user-attachments/assets/b94caff8-ea52-44d2-a364-25776329f321" />
+
 ---
 
 ## Features
