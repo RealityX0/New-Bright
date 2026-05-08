@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!--
+    New Bright panel icon — pure amber, no stroke.
+    Stroke was removed because AppIndicator3/Unity treats SVGs as template
+    images (recolours all opaque pixels to the panel foreground colour).
+    A companion PNG is generated at install time from this file for use
+    as the actual panel icon, bypassing Unity's template rendering.
+  -->
+  <g fill="#F5A623">
+    <circle cx="12" cy="12" r="4"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(45  12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(90  12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(135 12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(180 12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(225 12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(270 12 12)"/>
+    <rect x="11.2" y="1.5"  width="1.6" height="3.5" rx="0.8" transform="rotate(315 12 12)"/>
+  </g>
+</svg>
