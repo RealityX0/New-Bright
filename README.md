@@ -8,7 +8,7 @@ Version 3.3.0 · X11 + Wayland
 
 </br>
 
-<b>Adjust Brightness... Pop-up</b> (Optional)
+<b>Adjust Brightness... Pop-up</b>
 
 <img width="290" height="221" alt="NewBrightSliders" src="https://github.com/user-attachments/assets/b94caff8-ea52-44d2-a364-25776329f321" />
 
